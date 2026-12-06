@@ -53,8 +53,8 @@ ob_start();
                 </div>
  
                 <div class="col-md-3">
-                    <label for="product_condition" class="form-label">Colour <span class="text-danger" aria-hidden="true">*</span></label>
-                    <select name="product_condition" id="product_condition" class="form-select" required>
+                    <label for="product_colour" class="form-label">Colour <span class="text-danger" aria-hidden="true">*</span></label>
+                    <select name="product_colour" id="product_colour" class="form-select" required>
                         <option value="">Select Colour</option>
                         <option value="New">Light Brown</option>
                         <option value="New">Dark Brown</option>
@@ -65,8 +65,8 @@ ob_start();
                 </div>
  
                 <div class="col-md-3">
-                    <label for="year" class="form-label">Size <span class="text-danger" aria-hidden="true">*</span></label>
-                    <select name="product_year" id="year" class="form-select" required>
+                    <label for="product_size" class="form-label">Size <span class="text-danger" aria-hidden="true">*</span></label>
+                    <select name="product_size" id="product_size" class="form-select" required>
                         <option value="">Select Size</option>
                         <option value="2020">60*40 cm</option>
                         <option value="2021">80*40 cm</option>
